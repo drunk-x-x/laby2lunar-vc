@@ -8,7 +8,7 @@ encounter unexpected bugs/connectivity issues.
 ## Install
 
 1. Use Lunar Client's **Minecraft 1.8.9 Forge** profile.
-2. Download `Laby4VoiceForge-1.0.0.jar` and add it under **Mods** in
+2. Download `laby2lunar-1.0.0.jar` and add it under **Mods** in
    the profile's settings, or simply drag it into content from your file explorer
 3. Join a server and use an authenticated Minecraft account. The top-left
    voice status will show whether voicechat is connected.
