@@ -17,8 +17,8 @@ encounter unexpected bugs/connectivity issues.
 
 | Action | Default |
 | --- | --- |
-| Settings | V |
-| Push to talk | Caps lock |
+| Settings | V (default) |
+| Push to talk | Caps lock (defualt) |
 | Connect or disconnect voice | Assign under Minecraft **Controls → Laby4 Voice** (unbound by default) |
 | Mute someone's voice | `/mute vc <username>` (player must be in the server's player list) |
 | Unmute someone's voice | `/unmute vc <username>` or open **Settings → Muted players** and click **Unmute** |
