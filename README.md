@@ -57,10 +57,7 @@ are not available yet. Channels are not part of this release. Contact @m_dic
 on discord or @mylifeisawreck on telegram with bugs.
 
 LabyMod 3 uses an older voice addon and protocol than LabyMod 4. The updated
-decoder supports different Opus packet durations, but mixed-version audio
-still needs an in-game test; it is not guaranteed to fix every LabyMod 3 mic.
-Playback also tolerates non-consecutive packet numbers from older voice
-clients instead of interpreting every number skipped as missing speech.
+decoder supports different Opus packet durations.
 
 ## Source code
 
