@@ -48,9 +48,8 @@ of another player's physical push-to-talk key; **gray** means idle.
 
 This build uses an Opus jitter buffer and packet-loss concealment to reduce
 audio dropouts, and accepts speakers sending different Opus packet lengths
-(10, 20, 40, or 60 ms). It cannot repair audio that is already distorted by
-another player's microphone or connection. It has **not been verified across
-every Lunar setup, microphone, or server**. If you hear glitches or see misplaced icons, note the
+(10, 20, 40, or 60 ms). It has **not been verified across every Lunar setup,
+microphone, or server**. If you hear glitches or see misplaced icons, note the
 Minecraft/Lunar version, what happened, and whether it affects speaking,
 listening, or both. Microphone device selection and draggable HUD positioning
 are not available yet. Channels are not part of this release. Contact @m_dic
